@@ -4,5 +4,10 @@ body{
 }
 .para1{
     color: black;
-    font-family: fantasy;
+    font-family: cursive;
+    font-size: 100PX;
+}
+.title{
+    font-size: x-large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
